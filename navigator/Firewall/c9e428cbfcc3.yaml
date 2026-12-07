@@ -1,7 +1,7 @@
 id: c9e428cbfcc3
 name: FW-Herzebrock
 protocol: Web
-url: https://10.12.10.254:11115
+url: https://10.12.20.254:11115
 credentialRecord: ICpbK5xidGP7xYNo4IWTug
 web:
   autoSubmit: true
