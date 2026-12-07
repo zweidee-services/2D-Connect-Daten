@@ -1,0 +1,8 @@
+id: b771801ceb71
+name: vm-db01
+host: vm-db01.navigator-gruppe.de
+credentialRecord: WmKl79LDJ3GZWZdNimrvYg
+rdp:
+  redirectClipboard: true
+  adminSession: true
+effectivePort: 3389
