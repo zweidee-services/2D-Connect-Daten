@@ -5,5 +5,4 @@ url: https://10.12.20.254:11115
 credentialRecord: ICpbK5xidGP7xYNo4IWTug
 web:
   autoSubmit: true
-  openExternal: true
 effectivePort: 443
