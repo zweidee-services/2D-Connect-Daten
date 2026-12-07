@@ -1,7 +1,7 @@
 id: b771801ceb71
 name: vm-db01
 host: vm-db01.navigator-gruppe.de
-credentialRecord: WmKl79LDJ3GZWZdNimrvYg
+credentialRecord: 9HSLiOOaDZRTE_KD_7RRVQ
 rdp:
   redirectClipboard: true
   adminSession: true
