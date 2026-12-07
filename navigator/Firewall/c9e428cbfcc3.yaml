@@ -3,5 +3,7 @@ name: FW-Herzebrock
 protocol: Web
 url: https://10.12.10.254:11115
 credentialRecord: ICpbK5xidGP7xYNo4IWTug
-web: {}
+web:
+  autoSubmit: true
+  openExternal: true
 effectivePort: 443
