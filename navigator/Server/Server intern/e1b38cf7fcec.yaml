@@ -1,0 +1,7 @@
+id: e1b38cf7fcec
+name: vm-rds10
+host: vm-rds10.navigator-gruppe.de
+credentialRecord: 9HSLiOOaDZRTE_KD_7RRVQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

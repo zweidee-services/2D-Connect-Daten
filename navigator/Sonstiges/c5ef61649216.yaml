@@ -1,0 +1,9 @@
+id: c5ef61649216
+name: AudioCodes Gateway WD
+protocol: Web
+url: http://10.10.10.13/
+credentialRecord: z5rUdHUzFIkYDIaGVXxSjg
+web:
+  usernameSelector: '#ws_loginname'
+  passwordSelector: '#ws_loginpass'
+  autoSubmit: true

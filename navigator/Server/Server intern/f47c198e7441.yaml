@@ -1,0 +1,7 @@
+id: f47c198e7441
+name: vm-rds03
+host: vm-rds03.navigator-gruppe.de
+credentialRecord: 9HSLiOOaDZRTE_KD_7RRVQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

@@ -1,0 +1,9 @@
+id: 4226a8bbde9a
+name: HB-Canon-EG
+protocol: Web
+url: 10.12.10.201
+credentialRecord: RsUuBKYM6QUekqDd90rcVg
+web:
+  usernameSelector: input[name=username]
+  passwordSelector: input[name=password]
+  autoSubmit: true

@@ -1,0 +1,7 @@
+id: 408a16f25732
+name: vm-rds14
+host: vm-rds14.navigator-gruppe.de
+credentialRecord: 9HSLiOOaDZRTE_KD_7RRVQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

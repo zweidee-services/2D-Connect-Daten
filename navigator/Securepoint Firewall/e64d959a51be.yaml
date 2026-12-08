@@ -1,0 +1,9 @@
+id: e64d959a51be
+name: Securepoint navigator Cloud
+protocol: Web
+url: https://10.100.10.254:11115
+username: admin
+web:
+  usernameSelector: '#login-username'
+  passwordSelector: '#login-password'
+  autoSubmit: true

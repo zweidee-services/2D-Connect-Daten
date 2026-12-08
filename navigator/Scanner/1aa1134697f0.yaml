@@ -1,0 +1,7 @@
+id: 1aa1134697f0
+name: Wiedenbrück - Brother ADS-2800W
+protocol: Web
+url: https://10.10.10.200
+web:
+  passwordSelector: input[name=B1737]
+  autoSubmit: true

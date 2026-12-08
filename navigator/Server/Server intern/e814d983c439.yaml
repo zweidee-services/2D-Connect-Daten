@@ -1,0 +1,7 @@
+id: e814d983c439
+name: vm-app01 Ingentis
+host: vm-app01.navigator-gruppe.de
+credentialRecord: 9HSLiOOaDZRTE_KD_7RRVQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

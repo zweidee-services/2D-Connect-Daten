@@ -1,0 +1,8 @@
+id: b9bc2ca6a988
+name: Cambium Cloud
+protocol: Web
+url: https://support.cambiumnetworks.com/login
+username: oliver.dresch@navigator-gruppe.de
+web:
+  usernameSelector: input[name=email]
+  autoSubmit: true

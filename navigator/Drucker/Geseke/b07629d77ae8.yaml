@@ -1,0 +1,9 @@
+id: b07629d77ae8
+name: GS-Canon-EG
+protocol: Web
+url: 172.17.238.34
+credentialRecord: RsUuBKYM6QUekqDd90rcVg
+web:
+  usernameSelector: input[name=username]
+  passwordSelector: input[name=password]
+  autoSubmit: true

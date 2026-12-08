@@ -1,0 +1,9 @@
+id: 0be85f090f83
+name: Securepoint Terra Cloud
+protocol: Web
+url: https://192.168.200.254:11115/
+username: fwadmin
+web:
+  usernameSelector: '#login-username'
+  passwordSelector: '#login-password'
+  autoSubmit: true

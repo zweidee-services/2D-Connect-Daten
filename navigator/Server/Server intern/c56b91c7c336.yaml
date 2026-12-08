@@ -1,0 +1,7 @@
+id: c56b91c7c336
+name: vm-rds18
+host: vm-rds18.navigator-gruppe.de
+credentialRecord: 9HSLiOOaDZRTE_KD_7RRVQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

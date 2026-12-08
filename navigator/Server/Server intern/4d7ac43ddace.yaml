@@ -1,0 +1,7 @@
+id: 4d7ac43ddace
+name: vm-rds05
+host: vm-rds05.navigator-gruppe.de
+credentialRecord: 9HSLiOOaDZRTE_KD_7RRVQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

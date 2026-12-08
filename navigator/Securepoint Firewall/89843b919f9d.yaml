@@ -1,0 +1,9 @@
+id: 89843b919f9d
+name: Securepoint Dortmund
+protocol: Web
+url: https://10.14.10.254:11115
+username: admin
+web:
+  usernameSelector: '#login-username'
+  passwordSelector: '#login-password'
+  autoSubmit: true

@@ -1,0 +1,7 @@
+id: 0027bd00f626
+name: vm-rds06
+host: vm-rds06.navigator-gruppe.de
+credentialRecord: 9HSLiOOaDZRTE_KD_7RRVQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

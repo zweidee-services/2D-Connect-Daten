@@ -1,0 +1,7 @@
+id: 69ffc2953526
+name: vm-rds07
+host: vm-rds07.navigator-gruppe.de
+credentialRecord: 9HSLiOOaDZRTE_KD_7RRVQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

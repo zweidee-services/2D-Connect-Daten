@@ -1,0 +1,7 @@
+id: 165b598dff47
+name: vm-rds01 IT
+host: vm-rds01.navigator-gruppe.de
+credentialRecord: 9HSLiOOaDZRTE_KD_7RRVQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

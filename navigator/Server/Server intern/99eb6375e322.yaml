@@ -1,0 +1,7 @@
+id: 99eb6375e322
+name: vm-rds04
+host: vm-rds04.navigator-gruppe.de
+credentialRecord: 9HSLiOOaDZRTE_KD_7RRVQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

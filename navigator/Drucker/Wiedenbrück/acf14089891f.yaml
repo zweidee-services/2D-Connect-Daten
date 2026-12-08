@@ -1,0 +1,9 @@
+id: acf14089891f
+name: WD-Canon-OG
+protocol: Web
+url: 10.10.10.203
+credentialRecord: RsUuBKYM6QUekqDd90rcVg
+web:
+  usernameSelector: input[name=username]
+  passwordSelector: input[name=password]
+  autoSubmit: true

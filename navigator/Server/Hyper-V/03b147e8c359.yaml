@@ -1,0 +1,7 @@
+id: 03b147e8c359
+name: Hyper-V Host NODE02
+host: 10.200.1.12
+credentialRecord: apJQtmeof-b06ZpZuySbLg
+rdp:
+  redirectClipboard: true
+  adminSession: true

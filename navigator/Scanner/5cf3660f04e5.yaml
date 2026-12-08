@@ -1,0 +1,7 @@
+id: 5cf3660f04e5
+name: Herzebrock - Brother ADS-4500W
+protocol: Web
+url: https://10.12.10.200
+web:
+  passwordSelector: input[name=B18b4]
+  autoSubmit: true

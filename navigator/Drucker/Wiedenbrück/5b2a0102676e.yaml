@@ -1,0 +1,9 @@
+id: 5b2a0102676e
+name: WD-Canon-EG
+protocol: Web
+url: 10.10.10.202
+credentialRecord: RsUuBKYM6QUekqDd90rcVg
+web:
+  usernameSelector: input[name=username]
+  passwordSelector: input[name=password]
+  autoSubmit: true

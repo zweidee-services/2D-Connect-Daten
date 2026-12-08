@@ -1,0 +1,9 @@
+id: 0047b581e647
+name: Securepoint Geseke
+protocol: Web
+url: https://172.17.238.254:11115
+credentialRecord: ICpbK5xidGP7xYNo4IWTug
+web:
+  usernameSelector: '#login-username'
+  passwordSelector: '#login-password'
+  autoSubmit: true

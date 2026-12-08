@@ -1,0 +1,9 @@
+id: 22b2a79ce3bd
+name: AudioCodes Gateway GT
+protocol: Web
+url: http://10.11.10.10/
+credentialRecord: z5rUdHUzFIkYDIaGVXxSjg
+web:
+  usernameSelector: '#ws_loginname'
+  passwordSelector: '#ws_loginpass'
+  autoSubmit: true

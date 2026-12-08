@@ -1,0 +1,7 @@
+id: b39075ac0af2
+name: vm-rds09
+host: vm-rds09.navigator-gruppe.de
+credentialRecord: 9HSLiOOaDZRTE_KD_7RRVQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

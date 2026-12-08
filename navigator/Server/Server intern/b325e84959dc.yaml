@@ -1,0 +1,7 @@
+id: b325e84959dc
+name: vm-db02 Emma-DB
+host: vm-db02.navigator-gruppe.de
+credentialRecord: 9HSLiOOaDZRTE_KD_7RRVQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

@@ -1,0 +1,7 @@
+id: b99e59da30d6
+name: vm-rds12
+host: vm-rds12.navigator-gruppe.de
+credentialRecord: 9HSLiOOaDZRTE_KD_7RRVQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

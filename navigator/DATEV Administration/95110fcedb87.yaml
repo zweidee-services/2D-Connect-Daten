@@ -1,0 +1,9 @@
+id: 95110fcedb87
+name: MeinFiskal
+protocol: Web
+url: https://meinfiskal.de/kassenarchiv/start
+username: marcel23.02@hotmail.de
+web:
+  usernameSelector: '#mat-input-0'
+  passwordSelector: '#mat-input-1'
+  autoSubmit: true

@@ -1,0 +1,5 @@
+id: f5465a714781
+name: Nextcloud
+protocol: Ssh
+host: 192.168.200.20
+username: root

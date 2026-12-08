@@ -1,0 +1,9 @@
+id: 8db3657060e9
+name: Securepoint Gütersloh
+protocol: Web
+url: https://10.11.10.254:11115
+credentialRecord: ICpbK5xidGP7xYNo4IWTug
+web:
+  usernameSelector: '#login-username'
+  passwordSelector: '#login-password'
+  autoSubmit: true

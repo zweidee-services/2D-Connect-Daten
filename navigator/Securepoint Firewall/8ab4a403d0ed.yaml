@@ -1,0 +1,9 @@
+id: 8ab4a403d0ed
+name: Securepoint Herzebrock
+protocol: Web
+url: https://10.12.20.254:11115
+credentialRecord: ICpbK5xidGP7xYNo4IWTug
+web:
+  usernameSelector: '#login-username'
+  passwordSelector: '#login-password'
+  autoSubmit: true

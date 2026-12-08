@@ -1,0 +1,7 @@
+id: dce073f3e537
+name: SRV-03 Addison Server
+host: 192.168.200.30
+username: administrator
+rdp:
+  redirectClipboard: true
+  adminSession: true

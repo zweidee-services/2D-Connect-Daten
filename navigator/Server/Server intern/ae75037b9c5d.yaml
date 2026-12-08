@@ -1,0 +1,7 @@
+id: ae75037b9c5d
+name: vm-rds11
+host: vm-rds11.navigator-gruppe.de
+credentialRecord: 9HSLiOOaDZRTE_KD_7RRVQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

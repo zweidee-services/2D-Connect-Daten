@@ -1,0 +1,9 @@
+id: e6837afaf8b3
+name: GT-Canon-TA
+protocol: Web
+url: 10.11.10.201
+credentialRecord: RsUuBKYM6QUekqDd90rcVg
+web:
+  usernameSelector: input[name=username]
+  passwordSelector: input[name=password]
+  autoSubmit: true

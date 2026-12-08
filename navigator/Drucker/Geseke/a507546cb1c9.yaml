@@ -1,0 +1,9 @@
+id: a507546cb1c9
+name: GS-Canon-OG
+protocol: Web
+url: 172.17.238.36
+credentialRecord: RsUuBKYM6QUekqDd90rcVg
+web:
+  usernameSelector: input[name=username]
+  passwordSelector: input[name=password]
+  autoSubmit: true

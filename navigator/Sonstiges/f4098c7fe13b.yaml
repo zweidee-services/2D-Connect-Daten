@@ -1,0 +1,9 @@
+id: f4098c7fe13b
+name: NextCloud
+protocol: Web
+url: https://cloud.navigator-gruppe.de/login
+username: nc-admin
+web:
+  usernameSelector: input[name=user]
+  passwordSelector: input[name=password]
+  autoSubmit: true

@@ -1,0 +1,7 @@
+id: f9cae2617c17
+name: vm-file01 FSLogix
+host: vm-file01.navigator-gruppe.de
+credentialRecord: 9HSLiOOaDZRTE_KD_7RRVQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

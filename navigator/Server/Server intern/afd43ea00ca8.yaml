@@ -1,0 +1,7 @@
+id: afd43ea00ca8
+name: vm-ras01
+host: vm-ras01.navigator-gruppe.de
+credentialRecord: 9HSLiOOaDZRTE_KD_7RRVQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

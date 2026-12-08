@@ -1,0 +1,9 @@
+id: 19f53601beda
+name: AudioCodes Gateway HB
+protocol: Web
+url: http://10.12.10.10/
+credentialRecord: z5rUdHUzFIkYDIaGVXxSjg
+web:
+  usernameSelector: '#ws_loginname'
+  passwordSelector: '#ws_loginpass'
+  autoSubmit: true

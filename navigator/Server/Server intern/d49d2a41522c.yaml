@@ -1,0 +1,7 @@
+id: d49d2a41522c
+name: vm-app02 Backup
+host: vm-app02.navigator-gruppe.de
+credentialRecord: 9HSLiOOaDZRTE_KD_7RRVQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

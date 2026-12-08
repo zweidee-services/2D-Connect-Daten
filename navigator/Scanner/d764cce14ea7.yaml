@@ -1,0 +1,7 @@
+id: d764cce14ea7
+name: Gütersloh - Brother ADS-4900W
+protocol: Web
+url: https://10.11.10.200
+web:
+  passwordSelector: input[name=B1737]
+  autoSubmit: true

@@ -1,0 +1,9 @@
+id: e0088b63d6fe
+name: GT-Canon-hinten
+protocol: Web
+url: 10.11.10.202
+credentialRecord: RsUuBKYM6QUekqDd90rcVg
+web:
+  usernameSelector: INPUT:not([type=hidden])[name='username']
+  passwordSelector: INPUT:not([type=hidden])[name='password']
+  autoSubmit: true

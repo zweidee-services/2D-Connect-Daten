@@ -1,0 +1,7 @@
+id: 67254971d32f
+name: vm-rds-m01
+host: vm-rds-m01.navigator-gruppe.de
+credentialRecord: 9HSLiOOaDZRTE_KD_7RRVQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

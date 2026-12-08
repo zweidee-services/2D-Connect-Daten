@@ -1,0 +1,7 @@
+id: 2fc287fec691
+name: vm-rds02
+host: vm-rds02.navigator-gruppe.de
+credentialRecord: 9HSLiOOaDZRTE_KD_7RRVQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

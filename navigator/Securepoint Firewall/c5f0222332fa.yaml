@@ -1,0 +1,9 @@
+id: c5f0222332fa
+name: Securepoint Wiedenbrück
+protocol: Web
+url: https://10.10.10.254:11115
+credentialRecord: ICpbK5xidGP7xYNo4IWTug
+web:
+  usernameSelector: '#login-username'
+  passwordSelector: '#login-password'
+  autoSubmit: true

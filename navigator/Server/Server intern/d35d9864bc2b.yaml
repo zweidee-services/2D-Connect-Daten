@@ -1,0 +1,7 @@
+id: d35d9864bc2b
+name: vm-rds13
+host: vm-rds13.navigator-gruppe.de
+credentialRecord: 9HSLiOOaDZRTE_KD_7RRVQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

@@ -1,0 +1,7 @@
+id: 577a188b1f9b
+name: vm-rds17
+host: vm-rds17.navigator-gruppe.de
+credentialRecord: 9HSLiOOaDZRTE_KD_7RRVQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

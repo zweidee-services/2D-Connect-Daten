@@ -1,0 +1,7 @@
+id: 1a438571f49f
+name: vm-rds08
+host: vm-rds08.navigator-gruppe.de
+credentialRecord: 9HSLiOOaDZRTE_KD_7RRVQ
+rdp:
+  redirectClipboard: true
+  adminSession: true
