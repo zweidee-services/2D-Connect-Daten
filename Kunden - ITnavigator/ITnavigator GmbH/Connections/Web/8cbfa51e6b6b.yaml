@@ -1,6 +1,6 @@
 id: 8cbfa51e6b6b
 name: ITnavigator Riverbird
-protocol: Sftp
+protocol: Ftp
 host: w01cc1b5.kasserver.com
 port: 21
 credentialRecord: 3LCawfbQs4pE02XtvVJRrw
