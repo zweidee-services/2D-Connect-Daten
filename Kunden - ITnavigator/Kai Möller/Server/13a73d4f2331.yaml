@@ -1,0 +1,7 @@
+id: 13a73d4f2331
+name: DCSRV01
+host: 192.168.80.11
+credentialRecord: GTj8IgvRyY_1faA-xZNbvQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

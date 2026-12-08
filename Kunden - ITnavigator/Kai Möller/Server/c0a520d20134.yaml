@@ -1,0 +1,7 @@
+id: c0a520d20134
+name: TERMSRV01
+host: 192.168.80.14
+credentialRecord: GTj8IgvRyY_1faA-xZNbvQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

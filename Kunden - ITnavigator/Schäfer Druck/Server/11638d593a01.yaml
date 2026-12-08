@@ -1,0 +1,7 @@
+id: 11638d593a01
+name: vm-app02
+host: 192.168.10.16
+credentialRecord: DI7H7vK6zyB_vdG99mTTTA
+rdp:
+  redirectClipboard: true
+  adminSession: true

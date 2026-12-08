@@ -1,0 +1,7 @@
+id: cd6ffd979ac0
+name: HYPER-V01
+host: 192.168.10.1
+username: Administrator
+rdp:
+  redirectClipboard: true
+  adminSession: true

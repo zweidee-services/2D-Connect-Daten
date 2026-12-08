@@ -1,0 +1,7 @@
+id: 4c9285f97c07
+name: vm-app03
+host: 192.168.10.17
+credentialRecord: DI7H7vK6zyB_vdG99mTTTA
+rdp:
+  redirectClipboard: true
+  adminSession: true

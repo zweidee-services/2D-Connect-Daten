@@ -1,0 +1,7 @@
+id: b8e644585839
+name: vm-ads01
+host: 192.168.10.11
+credentialRecord: DI7H7vK6zyB_vdG99mTTTA
+rdp:
+  redirectClipboard: true
+  adminSession: true

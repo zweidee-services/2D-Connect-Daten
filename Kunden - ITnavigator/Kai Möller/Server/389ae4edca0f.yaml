@@ -1,0 +1,7 @@
+id: 389ae4edca0f
+name: APPSRV01
+host: 192.168.80.13
+credentialRecord: GTj8IgvRyY_1faA-xZNbvQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

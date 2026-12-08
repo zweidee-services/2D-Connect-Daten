@@ -1,0 +1,7 @@
+id: b389e552c494
+name: TERMSRV02
+host: 192.168.80.15
+credentialRecord: GTj8IgvRyY_1faA-xZNbvQ
+rdp:
+  redirectClipboard: true
+  adminSession: true

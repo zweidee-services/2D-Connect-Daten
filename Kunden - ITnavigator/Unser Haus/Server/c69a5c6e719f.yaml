@@ -1,0 +1,7 @@
+id: c69a5c6e719f
+name: SRV-02
+host: SRV-02
+credentialRecord: DI7H7vK6zyB_vdG99mTTTA
+rdp:
+  redirectClipboard: true
+  adminSession: true

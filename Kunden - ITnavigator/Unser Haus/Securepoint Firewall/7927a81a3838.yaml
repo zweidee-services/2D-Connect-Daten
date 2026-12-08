@@ -1,0 +1,9 @@
+id: 7927a81a3838
+name: Zentrale
+protocol: Web
+url: https://192.168.10.1:11115
+credentialRecord: AbbYl_Wny0P5OwQP6bz4CQ
+web:
+  usernameSelector: '#login-username'
+  passwordSelector: '#login-password'
+  autoSubmit: true

@@ -1,0 +1,6 @@
+id: a5fe16d5a254
+name: DMS-Mail (nicht im RMM)
+host: 192.168.10.15
+rdp:
+  redirectClipboard: true
+  adminSession: true

@@ -1,0 +1,7 @@
+id: 39803ca904de
+name: vm-app01
+host: 192.168.10.13
+credentialRecord: DI7H7vK6zyB_vdG99mTTTA
+rdp:
+  redirectClipboard: true
+  adminSession: true

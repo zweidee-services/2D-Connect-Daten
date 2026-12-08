@@ -1,0 +1,7 @@
+id: d59394096863
+name: vm-file01
+host: 192.168.10.12
+credentialRecord: DI7H7vK6zyB_vdG99mTTTA
+rdp:
+  redirectClipboard: true
+  adminSession: true

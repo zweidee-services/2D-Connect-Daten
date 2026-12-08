@@ -1,0 +1,7 @@
+id: d90cd095585c
+name: DMS-App
+host: 192.168.10.18
+credentialRecord: DI7H7vK6zyB_vdG99mTTTA
+rdp:
+  redirectClipboard: true
+  adminSession: true

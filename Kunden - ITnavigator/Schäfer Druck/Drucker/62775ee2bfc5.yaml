@@ -1,0 +1,9 @@
+id: 62775ee2bfc5
+name: Canon Dammstraße 38
+protocol: Web
+url: 10.11.10.200
+username: Administrator
+web:
+  usernameSelector: input[name=username]
+  passwordSelector: input[name=password]
+  autoSubmit: true

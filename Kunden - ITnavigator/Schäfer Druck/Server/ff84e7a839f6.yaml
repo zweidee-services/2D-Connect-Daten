@@ -1,0 +1,6 @@
+id: ff84e7a839f6
+name: vm-app04 (nicht im RMM)
+host: 192.168.10.20
+notes: Belichter für die Vorstufe
+rdp:
+  redirectClipboard: true

@@ -1,0 +1,7 @@
+id: ccf88a757025
+name: vm-rds01
+host: 192.168.10.14
+credentialRecord: DI7H7vK6zyB_vdG99mTTTA
+rdp:
+  redirectClipboard: true
+  adminSession: true

@@ -1,0 +1,5 @@
+id: 880d9e003b70
+name: Kerio Control Firewall
+protocol: Web
+url: https://192.168.80.254:4081/admin
+credentialRecord: KvZBP3bPlV51eGC2FZ_O2w

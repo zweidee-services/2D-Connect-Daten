@@ -1,0 +1,9 @@
+id: d06d74e37d5d
+name: ABW
+protocol: Web
+url: https://192.168.199.1:11115/
+credentialRecord: gqtlkYknSMYVAf3IqJqO2w
+web:
+  usernameSelector: '#login-username'
+  passwordSelector: '#login-password'
+  autoSubmit: true

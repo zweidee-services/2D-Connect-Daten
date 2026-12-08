@@ -1,0 +1,9 @@
+id: 624fe84dbe8e
+name: Cloud
+protocol: Web
+url: https://192.168.99.254:11115
+credentialRecord: u5wORUj2Ofn4KR7wNA_Q2A
+web:
+  usernameSelector: '#login-username'
+  passwordSelector: '#login-password'
+  autoSubmit: true

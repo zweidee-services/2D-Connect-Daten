@@ -1,0 +1,7 @@
+id: 7de289c9b81f
+name: SRV-TS01
+host: SRV-TS01
+credentialRecord: DI7H7vK6zyB_vdG99mTTTA
+rdp:
+  redirectClipboard: true
+  adminSession: true

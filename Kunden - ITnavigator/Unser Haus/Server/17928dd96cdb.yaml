@@ -1,0 +1,7 @@
+id: 17928dd96cdb
+name: SRV-DB1
+host: SRV-DB1
+credentialRecord: DI7H7vK6zyB_vdG99mTTTA
+rdp:
+  redirectClipboard: true
+  adminSession: true
