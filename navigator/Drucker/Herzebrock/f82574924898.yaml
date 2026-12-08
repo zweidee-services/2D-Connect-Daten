@@ -1,7 +1,7 @@
 id: f82574924898
 name: HB-Canon-OG
 protocol: Web
-url: 10.12.10.202
+url: 10.12.10.202:8000/rps
 credentialRecord: RsUuBKYM6QUekqDd90rcVg
 web:
   usernameSelector: input[name=username]
