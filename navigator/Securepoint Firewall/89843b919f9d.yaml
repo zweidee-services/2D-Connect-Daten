@@ -3,7 +3,7 @@ name: Securepoint Dortmund
 protocol: Web
 url: https://10.14.10.254:11115
 username: admin
-credentialRecord: ICpbK5xidGP7xYNo4IWTug
+credentialRecord: 1eAFK5pDiS07hJa74gRMOA
 web:
   usernameSelector: '#login-username'
   passwordSelector: '#login-password'
