@@ -1,6 +1,6 @@
 id: b6e4d0580c51
 name: DATEVasp VM
-host: DATEVasp
+host: 10.12.70.30
 credentialRecord: j7yWzLG1Ee9rh1ts97Lr1g
 rdp:
   redirectClipboard: true
