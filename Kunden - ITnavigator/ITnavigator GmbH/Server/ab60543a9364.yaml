@@ -1,0 +1,5 @@
+id: ab60543a9364
+name: SRV-TRMM (Filetransfer)
+protocol: Scp
+host: 192.168.200.11
+credentialRecord: 1gEa5MSShEGbgRIlYvokww
